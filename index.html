@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lens Launcher</title>
+<meta name="description" content="Launcher para Minecraft: Java Edition en Windows, escrito en Rust. En desarrollo.">
+<meta name="theme-color" content="#08080b">
+<link rel="icon" href="logo.png">
+<style>
+@font-face { font-family: Sora; src: url(Sora.ttf); font-weight: 100 800; font-display: swap }
+* { box-sizing: border-box; margin: 0 }
+body { background: #08080b; color: #b9b7c0; font: 400 17px/1.6 Sora, sans-serif }
+main, footer { width: min(1040px, 100% - 40px); margin-inline: auto }
+header { padding: 56px 0 40px; display: grid; gap: 18px; justify-items: start }
+header img { width: 84px; height: 84px }
+h1, h2, strong { color: #fff }
+h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: 1.05; font-weight: 700; letter-spacing: -.03em }
+h2 { font-size: 1.35rem; line-height: 1.3; margin-bottom: 12px }
+p { max-width: 62ch }
+p + p { margin-top: 12px }
+.estado { border-left: 3px solid #ff4258; padding-left: 14px; color: #fff }
+.captura { display: block; width: 100%; height: auto; border: 1px solid #2a2930; border-radius: 16px }
+section { padding: 44px 0 0 }
+ul { padding-left: 20px; max-width: 62ch }
+li { margin-bottom: 10px }
+li::marker { color: #ff4258 }
+a { color: #ff8090 }
+a:focus-visible { outline: 2px solid #ff4258; outline-offset: 3px }
+footer { margin-top: 56px; padding: 26px 0 48px; border-top: 1px solid #2a2930; font-size: 14px }
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="logo.png" alt="" width="84" height="84">
+<h1>Lens Launcher</h1>
+<p>Un launcher para Minecraft: Java Edition en Windows, escrito desde cero en Rust.</p>
+<p class="estado">En desarrollo. Todavía no se puede descargar.</p>
+</header>
+
+<img class="captura" src="lens.png" width="1024" height="716" alt="Pantalla de inicio de Lens con una instancia abierta, un paisaje pixelado y la skin del jugador">
+
+<section>
+<h2>Qué hace</h2>
+<ul>
+<li><strong>Instancias.</strong> Cada una tiene su versión de Minecraft, sus mods y sus mundos.</li>
+<li><strong>Descargas oficiales.</strong> Baja los archivos del juego de los servidores de Mojang y comprueba que llegan bien.</li>
+<li><strong>Mods de Modrinth.</strong> Busca los compatibles con tu instancia y los instala con los que necesiten.</li>
+</ul>
+</section>
+
+<section>
+<h2>Inicio de sesión</h2>
+<p>Esta parte está en desarrollo. Para jugar habrá que entrar con una cuenta de Microsoft que tenga Minecraft: Java Edition.</p>
+<p>La sesión se inicia en tu navegador, en la página de Microsoft, así que Lens no ve tu contraseña. No hay modo sin cuenta ni versión pirata.</p>
+</section>
+
+<section lang="en">
+<h2>In English</h2>
+<p>Lens Launcher is a Windows launcher for Minecraft: Java Edition, written from scratch in Rust. It manages Fabric instances, downloads the game files from Mojang's servers and installs mods from Modrinth. It is in development and not available for download yet.</p>
+<p>Playing will require signing in, in the browser, with a Microsoft account that owns Minecraft: Java Edition. There is no offline or cracked mode, and Lens does not bypass authentication, ownership or license checks.</p>
+</section>
+</main>
+
+<footer>
+<p>Hecho por art3mixje.</p>
+<p lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+</footer>
+</body>
+</html>
